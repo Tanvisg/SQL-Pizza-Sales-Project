@@ -6,7 +6,7 @@ This project explores a pizza store dataset using SQL to analyze sales performan
 
 ## Project Structure
 
-![alt text](ER_diagaram.png)
+![alt text](ER_diagram.png)
 orders: order_id,date,time 
 orders_details: order_details_id,order_id,pizza_id,quantity 
 pizzas: pizza_id,pizza_type_id,size,price pizzas_types: pizza_type_id,name,category,ingredients
