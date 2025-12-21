@@ -6,6 +6,10 @@ This project explores a pizza store dataset using SQL to analyze sales performan
 
 ## Project Structure
 
+![alt text](ER_diagaram.png)
+orders: order_id,date,time 
+orders_details: order_details_id,order_id,pizza_id,quantity 
+pizzas: pizza_id,pizza_type_id,size,price pizzas_types: pizza_type_id,name,category,ingredients
 
 ---
 
@@ -37,14 +41,6 @@ This project explores a pizza store dataset using SQL to analyze sales performan
 - Window functions  
 - Ranking functions  
 - Subqueries  
-
----
-
-## How to Run the Project
-1. Clone the repository  
-2. Open MySQL Workbench or any SQL client  
-3. Run the scripts:
-
 
 ---
 
