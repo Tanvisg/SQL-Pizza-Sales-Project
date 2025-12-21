@@ -29,8 +29,6 @@ This project explores a pizza store dataset using SQL to analyze sales performan
 - Cumulative revenue over time
 - Top 3 pizzas by revenue for each category
 
-All query solutions are available in `sql/queries_analysis.sql`.
-
 ---
 
 ## Skills Demonstrated
